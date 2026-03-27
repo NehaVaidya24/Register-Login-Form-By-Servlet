@@ -1,0 +1,67 @@
+@charset "UTF-8";
+body {
+		background-image : url("../Images/background.jpg");
+		background-size : cover;
+		background-repeat : no-repeat;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 100px;
+	}
+	
+	.container {
+		display : flex;
+		flex-direction : row;
+		gap : 120px;
+	}
+	
+	.image {
+    width: 300px;
+    height: auto;
+    margin-left : 17%;
+	}
+
+	.registration {
+	    display: flex;
+	    flex-direction: column;
+	    gap: 10px;
+	}
+	
+	form {
+        background-color: #ffffff;
+        padding: 30px;
+        border-radius: 10px;
+        width: 500px;
+        margin: auto;
+        box-shadow: 0 0 10px rgba(0,0,0,0.4);
+    }
+    
+    input[type="text"]
+    {
+     width : 400px;
+     height : 50px;
+     border-radius : 10px;
+    }
+    
+    input[type="text"]::placeholder
+    {
+     font-style:italic;
+     font-size : 15px;
+     font-weight:700;
+    }
+    
+    input[type="submit"] {
+        background-color: #a8d5ff;
+        color: black;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        width : 170px;
+        height : 50px;
+        font-size:17px;
+        font-weight:700;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #8ec9ff;
+    }
